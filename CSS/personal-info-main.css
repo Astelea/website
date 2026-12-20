@@ -111,32 +111,24 @@ html {
     min-height: 650px;
 }
 
+.hero-profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+    padding-top: 44px;
+}
+
 .personalImage {
     position: relative;
-    width: auto;
-    height: 250px;
+    width: 180px;
+    height: 180px;
+    flex: 0 0 180px;
     text-align: center;
-    top: 44px;
 }
 
 .personalImage a {
     position: relative;
-}
-
-.personalImage a:before {
-    content: "";
-    border: 15px solid rgb(117 49 171);
-    border-radius: 50%;
-    height: 180px;
-    width: 180px;
-    position: absolute;
-    left: 0;
-    -webkit-animation: pulsate 1.6s ease-out;
-    animation: pulsate 1.6s ease-out;
-    -webkit-animation-iteration-count: infinite;
-    animation-iteration-count: infinite;
-    opacity: 0.0;
-    z-index: 99;
 }
 
 .personalImage img {
@@ -144,20 +136,17 @@ html {
     border-radius: 50%;
     height: 180px;
     width: 180px;
+    object-fit: cover;
     padding: 0;
     margin: 0;
-    border: 15px solid transparent;
+    border: 0;
     z-index: 9999;
     -webkit-transition: all .3s ease-out;
     transition: all .3s ease-out;
 }
 
-.personalImage a:hover img {
-    transform: scale(1.06, 1.06);
-}
-
-.personalImage a:hover:before {
-    animation: none;
+.hero-details {
+    text-align: left;
 }
 
 
@@ -188,6 +177,17 @@ html {
     font-size: smaller;
     font-family: serif, '宋体';
     display: none;
+}
+
+@media (max-width: 768px) {
+    .hero-profile {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .hero-details {
+        text-align: center;
+    }
 }
 
 
