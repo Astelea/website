@@ -1,7 +1,7 @@
 var config = {
     /* Demo profile data for the template. Replace as needed. */
     name: "Effie Tomkinson",
-    nameuser: "Effie Tomkinson (Astelea)",
+    username: "(Astelea)",
     sex: "Backend / Systems",
     age: "Shanghai, China",
     phone: '<a href="https://github.com/happysnaker" target="_blank">github.com/happysnaker</a>',
