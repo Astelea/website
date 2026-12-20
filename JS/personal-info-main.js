@@ -9,6 +9,9 @@ $(function () {
         $(".self-intro").html(config.welcome);
         $(".profile-page .page-header").css("background-image", "url(" + config.url[0] + ")");
         $(".myphoto").attr("src", config.url[1]);
+        $(".about-box").css("--about-box-color", config.about_box_color);
+        $(".about-box-left").html(config.about_box_left_text);
+        $(".about-box-right").html(config.about_box_right_text);
     }
 
 

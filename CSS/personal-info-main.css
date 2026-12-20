@@ -175,6 +175,26 @@ html {
     margin-top: 40px;
 }
 
+.about-box {
+    --about-box-color: #e9ecef;
+    display: flex;
+    width: 75%;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    background-color: var(--about-box-color);
+    border-radius: 0.1875rem;
+    box-shadow: -1px 5px 25px 0 rgb(0 0 0 / 20%);
+}
+
+.about-box-half {
+    width: 50%;
+    padding: 24px;
+}
+
+.about-box-left {
+    border-right: 1px solid rgb(0 0 0 / 15%);
+}
+
 
 
 .section-title {
