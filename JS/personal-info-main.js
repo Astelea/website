@@ -6,7 +6,17 @@ addScript();
 $(function () {
     if (config) {
         $(".log").html(config.log);
+        $(".hero-details h2.name").text(config.name);
+        $(".hero-details h3.username").text(config.username);
         $(".self-intro").html(config.welcome);
+        $(".me").html(config.about);
+        $(".gg.name").text(config.name);
+        $(".sex").text(config.sex);
+        $(".age").text(config.age);
+        $(".phone").html(config.phone);
+        $(".email").text(config.email);
+        $(".address").html(config.address);
+        $(".for-work").text(config.excpect_work);
         $(".profile-page .page-header").css("background-image", "url(" + config.url[0] + ")");
         $(".myphoto").attr("src", config.url[1]);
         $(".about-box").css("--about-box-color", config.about_box_color);
