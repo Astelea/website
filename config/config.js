@@ -19,7 +19,7 @@ var config = {
         "Good documentation compounds engineering impact."
     ],
 
-    welcome: "Backend / Systems Engineer<br>Go · Java · Distributed Systems<br>Go / Java backend builder<br>Glad to have you here.",
+    welcome: "Systems Administrator<br>Cyber Security Analyst<br>Pokémon VGC Competitor<br>Game Challenge Runner",
 
     about: "<p>你好，我是 Shirong Lu（happysnaker），专注 Go / Java 后端、分布式系统、RPC、可观测性与工程效率。</p>" +
         "<p>我持续公开构建可复用的工程资产，例如 Go 服务脚手架、后端工程师成长清单、系统学习笔记与技术博客。</p>" +
