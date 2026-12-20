@@ -115,7 +115,7 @@ html {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 36px;
+    gap: 48px;
     padding-top: 44px;
 }
 
@@ -133,10 +133,9 @@ html {
 
 .personalImage img {
     position: relative;
-    border-radius: 50%;
     height: 180px;
     width: 180px;
-    object-fit: cover;
+    object-fit: contain;
     padding: 0;
     margin: 0;
     border: 0;
@@ -154,24 +153,6 @@ html {
     color: rgba(255, 255, 255, 0.88);
 }
 
-.page-header .motto {
-    color: rgba(255, 255, 255, 0.88);
-}
-
-.page-header .motto::after {
-    position: relative;
-    top: 5px;
-    display: inline-block;
-    height: 20px;
-    margin-left: 5px;
-    content: " ";
-    -webkit-animation: blink .5s step-end infinite alternate;
-    animation: blink .5s step-end infinite alternate;
-    border-right: 2px solid;
-}
-
-
-
 .page-header .self-intro {
     color: rgba(255, 255, 255, 0.8);
     font-size: smaller;
@@ -188,6 +169,10 @@ html {
     .hero-details {
         text-align: center;
     }
+}
+
+.about-section {
+    margin-top: 40px;
 }
 
 

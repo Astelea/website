@@ -216,51 +216,6 @@ $(function () {
 
 
 
-    // ---- 座右铭字缓出效果 -----
-    var text = "Build useful things, then explain them clearly.";
-    var length = text.length;
-    let index = 0;
-    var mottoArrs = config.motto;
-    // $.ajaxSettings.async = false;
-    // $.getJSON("./motto.json", function (data) {
-    //     mottoArrs = data;
-    // })
-    var e1 = setInterval(insWords, 150);
-    var e2 = 0;
-
-    function insWords() {
-        if (index <= length + 1 && index >= 0) {
-            $(".page-header .motto").append(text[index]);
-        }
-        index++;
-        if (index > length) {
-            index += 50;
-            e2 = setInterval(delWords, 50);
-            clearInterval(e1);
-        }
-    }
-
-    function delWords() {
-        if (index <= length && index >= 0) {
-            let shower = text.substr(0, index);
-            $(".page-header .motto").html(shower);
-        }
-        index--;
-        if (index < 0) {
-            index = -5;
-            let i = Math.floor(mottoArrs.length * Math.random());
-            text = mottoArrs[i];
-            length = text.length;
-            e1 = setInterval(insWords, 150);
-            clearInterval(e2);
-        }
-
-    }
-
-    // ----- END ------
-
-
-
     //--- 绑定按钮特效和文字淡入淡出 ---
     $(".self-intro").fadeIn(3000);
     $(".hvr-bounce-to-right").fadeIn(3000);
