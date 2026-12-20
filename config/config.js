@@ -24,9 +24,6 @@ var config = {
     about: "<p>你好，我是 Shirong Lu（happysnaker），专注 Go / Java 后端、分布式系统、RPC、可观测性与工程效率。</p>" +
         "<p>我持续公开构建可复用的工程资产，例如 Go 服务脚手架、后端工程师成长清单、系统学习笔记与技术博客。</p>" +
         "<p>近期我也在为 urfave/cli、go-chi/chi、GitHub Docs、Docker Docs、OpenTelemetry 等项目持续提交代码修复与工程相关贡献，把可复用经验沉淀成公开资产。</p>",
-    about_box_color: "#979ee9",
-    about_box_left_text: "Left text",
-    about_box_right_text: "Right text",
 
     skills: [
         ["Go", 90, "#00ADD8"],
