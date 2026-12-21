@@ -21,7 +21,7 @@ var config = {
 
     welcome: "Systems Administrator<br>Cyber Security Analyst<br>Pokémon VGC Competitor<br>Game Challenge Runner",
 
-    about: "test"
+    about: "test",
 
     skills: [
         ["Go", 90, "#00ADD8"],
