@@ -252,6 +252,61 @@ html {
     text-align: left;
 }
 
+.competition-card .competition-column {
+    height: 100%;
+}
+
+.pokemon-profile {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.pokemon-avatar {
+    width: 110px;
+    height: 110px;
+    flex: 0 0 auto;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.pokemon-list {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.pokemon-list li {
+    margin-bottom: 8px;
+}
+
+.pokemon-list .pokemon-note {
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+.challenge-description {
+    padding: 16px;
+    margin-bottom: 12px;
+    background-color: rgba(0, 0, 0, 0.04);
+    border-radius: 4px;
+}
+
+.challenge-link {
+    margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+    .pokemon-profile {
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .pokemon-avatar {
+        width: 90px;
+        height: 90px;
+    }
+}
+
 .about-section .card:hover,
 .skill-section .card:hover,
 .experience-section .card:hover,
