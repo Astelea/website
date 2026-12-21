@@ -359,7 +359,8 @@ html {
 
     .pokemon-avatar {
         width: 90px;
-        height: 90px;
+        height: auto;
+        object-fit: contain;
     }
 }
 
