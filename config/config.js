@@ -18,7 +18,7 @@ var config = {
         "Good documentation compounds engineering impact."
     ],
 
-    welcome: "Systems Administrator & Cyber Security Analyst<br>Pokémon VGC Competitor & Coach<br>Game Challenge Runner & Technical Player<br>Competitive Rhythm Game Charter",
+    welcome: "Systems Administrator & Security Analyst<br>Pokémon VGC Competitor & Coach<br>Game Challenge Runner & Technical Player<br>Competitive Rhythm Game Charter",
 
     about: "Hey, I'm Effie, I've built a networking program to scan for vulnerabilities without having to import libraries. I have worked as a Systems Administrator for two years and dealt with live cyber attacks, I also have played in several tournaments for rhythm games and Pokemon VGC. I also do challenge runs for games like modded Minecraft, Arcaea, Celeste, etc.",
 
