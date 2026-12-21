@@ -3,7 +3,7 @@ var config = {
     name: "Effie Tomkinson",
     username: "Effie Tomkinson (Astelea)",
     sex: "Systems Administrator",
-    age: "Saltash, UK",
+    age: "United Kingdom",
     phone: '<a href="https://github.com/Average-French-Deleter target="_blank">github.com/Average-French-Deleter</a>',
     email: "effietks@gmail.com",
     address: '<a href="https://average-french-deleter.github.io/website/" target="_blank">average-french-deleter.github.io/website/</a>',
