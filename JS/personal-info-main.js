@@ -11,7 +11,7 @@ $(function () {
         $(".self-intro").html(config.welcome);
         $(".me").html(config.about);
         $(".gg.name").text(config.name);
-        $(".sex").text(config.sex);
+        $(".job").text(config.job);
         $(".age").text(config.age);
         $(".phone").html(config.phone);
         $(".email").text(config.email);
