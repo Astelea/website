@@ -4,7 +4,7 @@ var config = {
     username: "Effie Tomkinson (Astelea)",
     sex: "Systems Administrator",
     age: "United Kingdom",
-    phone: '<a href="https://github.com/Average-French-Deleter target="_blank">github.com/Average-French-Deleter</a>',
+    phone: 'A Levels',
     email: "effietks@gmail.com",
     address: '<a href="https://average-french-deleter.github.io/website/" target="_blank">average-french-deleter.github.io/website/</a>',
     qq: '<strong>Template saved you time?</strong> <a href="https://happysnaker.github.io/support/#from-resume" target="_blank">Tip ¥9.9 / ¥19.9 via WeChat / Alipay</a><br><strong>Portfolio still feels generic / student-ish?</strong> <a href="https://happysnaker.github.io/review/" target="_blank">Book a ¥29.9 quick read / ¥99 async review</a>',
