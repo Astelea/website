@@ -20,7 +20,7 @@ var config = {
 
     welcome: "Systems Administrator & Security Analyst<br>Pokémon VGC Competitor & Coach<br>Game Challenge Runner & Technical Player<br>Competitive Rhythm Game Charter",
 
-    about: "Hey, I'm Effie, I've worked as a Systems Administrator for over two years and have dealt with live cyber attacks. I've built a networking program to scan for vulnerabilities without having to import libraries. I also have played in several tournaments for rhythm games and Pokémon VGC. I also do challenge runs for games like modded Minecraft, Arcaea, Celeste, etc.",
+    about: "Hey, I'm Effie, I've worked as a Systems Administrator for over two years and have dealt with live cyber attacks. I've built a networking program to scan for vulnerabilities without having to import libraries. I also have played in several tournaments for rhythm games and Pokémon VGC. I also do challenge runs for games like modded Minecraft, Arcaea, Celeste, etc. I am also interested in niche subgenres of music, graphic design, and a rodent lover.",
     
     url: [
         "./images/index_background.jpg",
