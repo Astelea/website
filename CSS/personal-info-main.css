@@ -252,8 +252,31 @@ html {
     text-align: left;
 }
 
-.competition-card .competition-column {
-    height: 100%;
+.competition-section {
+    position: relative;
+    background-image: url("../images/bg-skypillar.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+.competition-section::before {
+    position: absolute;
+    content: "";
+    inset: 0;
+    background: black;
+    opacity: 0.7;
+    z-index: 0;
+}
+
+.competition-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+.competition-card {
+    background: transparent;
+    box-shadow: none;
+    border: 0;
 }
 
 .pokemon-profile {
@@ -272,7 +295,7 @@ html {
 
 .pokemon-list {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     flex-wrap: wrap;
     gap: 16px;
     margin: 0;
