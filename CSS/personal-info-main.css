@@ -294,11 +294,15 @@ html {
 }
 
 .competition-section {
-    padding-top: 30px;
+    padding-top: 20px;
     position: relative;
     background-image: url("../images/bg-skypillar.jpg");
     background-position: center center;
     background-size: cover;
+}
+
+.competition-section .section-title {
+    color: #ffffff;
 }
 
 .pokemon-profile {
