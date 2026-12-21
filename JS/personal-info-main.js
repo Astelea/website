@@ -7,7 +7,7 @@ $(function () {
     if (config) {
         $(".log").html(config.log);
         $(".hero-details h2.name").text(config.name);
-        $(".hero-details h3.username").text(config.username);
+        $(".hero-details h2.username").text(config.username);
         $(".self-intro").html(config.welcome);
         $(".me").html(config.about);
         $(".gg.name").text(config.name);
