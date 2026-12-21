@@ -18,7 +18,7 @@ var config = {
         "Good documentation compounds engineering impact."
     ],
 
-    welcome: "Systems Administrator<br>Cyber Security Analyst<br>Pokémon VGC Competitor<br>Game Challenge Runner",
+    welcome: "Systems Administrator & Cyber Security Analyst<br>Pokémon VGC Competitor & Coach<br>Game Challenge Runner & Technical Player<br>Competitive Rhythm Game Charter",
 
     about: "test",
 
