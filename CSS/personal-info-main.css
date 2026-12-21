@@ -353,14 +353,14 @@ html {
 
 @media (max-width: 576px) {
     .pokemon-profile {
-        align-items: flex-start;
+        align-items: centre;
         gap: 16px;
     }
 
     .pokemon-avatar {
-        width: 90px;
-        height: auto;
-        object-fit: contain;
+        width: 126px;
+        height: 196;
+        object-fit: none;
     }
 }
 
